@@ -1,466 +1,466 @@
 ﻿type,term,count
-unigram,can,101888
-unigram,office,78233
-unigram,company,50790
-unigram,post,48361
-unigram,home,47478
-unigram,it's,42200
-unigram,i'm,37375
-unigram,don't,37197
-unigram,don,34749
-unigram,take,32786
-unigram,good,32123
-unigram,hours,30494
-unigram,read,29125
-unigram,something,26162
-unigram,you're,25639
-unigram,new,25366
-unigram,done,24467
-unigram,use,24069
-unigram,looking,23503
-unigram,wfh,23014
-unigram,find,22846
-unigram,pay,22622
-unigram,team,22590
-unigram,rules,22430
-unigram,every,22398
-unigram,never,22153
-unigram,companies,21941
-unigram,everyone,21827
-unigram,someone,21535
-unigram,rto,19569
-unigram,experience,18668
-unigram,well,18615
-unigram,subreddit,18606
-unigram,better,18598
-unigram,person,17994
-unigram,money,17932
-unigram,try,17926
-unigram,real,17432
-unigram,please,17379
-unigram,first,17219
-unigram,sure,17140
-unigram,help,16792
-unigram,always,16598
-unigram,worked,16524
-unigram,start,16457
-unigram,around,16324
-unigram,keep,16009
-unigram,without,15983
-unigram,anyone,15937
-unigram,manager,15501
-unigram,long,15476
-unigram,since,15360
-unigram,life,15270
-unigram,anything,15221
-unigram,comments,15185
-unigram,remotework,15115
-unigram,that's,14811
-unigram,i've,14793
-unigram,check,14760
-unigram,look,14442
-unigram,reddit,14361
-unigram,different,14270
-unigram,call,14023
-unigram,employees,14022
-unigram,bot,13774
-unigram,commute,13597
-unigram,meetings,13576
-unigram,another,13575
-unigram,desk,13515
-unigram,less,13494
-unigram,message,13388
-unigram,lol,13363
-unigram,thank,13266
-unigram,etc,13266
-unigram,maybe,12966
-unigram,care,12926
-unigram,best,12875
-unigram,used,12872
-unigram,trying,12719
-unigram,yes,12646
-unigram,meeting,12639
-unigram,hour,12502
-unigram,already,12458
-unigram,role,12424
-unigram,away,12389
-unigram,teams,12316
-unigram,ask,12305
-unigram,submit,12210
-unigram,come,12127
-unigram,least,12121
-unigram,part,12090
-unigram,give,12024
-unigram,last,11956
-unigram,else,11923
-unigram,case,11870
-unigram,sub,11753
-unigram,full,11741
-unigram,business,11729
-unigram,might,11706
-unigram,great,11706
-unigram,let,11681
-unigram,remotely,11646
-unigram,lunch,11643
-unigram,menu,11470
-unigram,fully,11429
-unigram,acknowledgement,11426
-unigram,tutorial,11404
-unigram,readtherulesapp,11366
-unigram,live,11307
-unigram,enough,11284
-unigram,app,11222
-unigram,point,11202
-unigram,boss,11158
-unigram,probably,11079
-unigram,data,11035
-unigram,leave,11005
-unigram,yeah,10967
-unigram,started,10920
-unigram,love,10901
-unigram,everything,10883
-unigram,paid,10855
-unigram,nothing,10799
-unigram,tell,10784
-unigram,using,10679
-unigram,hard,10622
-unigram,hybrid,10547
-unigram,management,10536
-unigram,makes,10513
-unigram,small,10486
-unigram,though,10477
-unigram,put,10379
-unigram,move,10275
-unigram,old,10196
-unigram,may,10187
-unigram,can't,10090
-unigram,comment,10056
-unigram,workers,10011
-unigram,laptop,9963
-unigram,sounds,9905
-unigram,end,9889
-unigram,set,9868
-unigram,works,9757
-unigram,problem,9739
-unigram,making,9609
-unigram,option,9544
-unigram,bad,9504
-unigram,next,9450
-unigram,ever,9425
-unigram,phone,9422
-unigram,doesn't,9406
-unigram,stuff,9388
-unigram,big,9292
-unigram,support,9289
-unigram,instead,9257
-unigram,talk,9202
-unigram,free,9195
-unigram,little,9178
-unigram,usually,9173
-unigram,calls,9159
-unigram,minutes,9156
-unigram,email,9142
-unigram,online,9049
-unigram,reason,8997
-unigram,either,8968
-unigram,space,8967
-unigram,personal,8958
-unigram,roles,8952
-unigram,times,8946
-unigram,employee,8930
-unigram,doesn,8869
-unigram,state,8839
-unigram,sometimes,8837
-unigram,place,8811
-unigram,changed,8784
-unigram,account,8752
-unigram,open,8720
-unigram,mean,8697
-unigram,change,8470
-unigram,per,8333
-unigram,house,8310
-unigram,main,8308
-unigram,went,8217
-unigram,position,8172
-unigram,kind,8130
-unigram,stay,8043
-unigram,employer,8022
-unigram,questions,8010
-unigram,community,7972
-unigram,especially,7931
-unigram,hiring,7902
-unigram,didn,7864
-unigram,understand,7861
-unigram,didn't,7854
-unigram,i'd,7819
-unigram,honestly,7751
-unigram,worth,7720
-unigram,room,7711
-unigram,offer,7688
-unigram,moment,7684
-unigram,based,7656
-unigram,thanks,7645
-unigram,outside,7590
-unigram,scam,7580
-unigram,skills,7561
-unigram,others,7509
-unigram,productivity,7490
-unigram,issue,7470
-unigram,social,7448
-unigram,told,7447
-unigram,kids,7396
-unigram,literally,7342
-unigram,definitely,7338
-unigram,needed,7328
-unigram,isn't,7287
-unigram,bit,7286
-unigram,automatically,7233
-unigram,saying,7191
-unigram,tasks,7180
-unigram,project,7141
-unigram,understanding,7119
-unigram,side,7046
-unigram,taking,7034
-unigram,country,7003
-unigram,covid,6984
-unigram,shit,6965
-unigram,found,6964
-unigram,they're,6962
-unigram,often,6929
-unigram,unless,6921
-unigram,walk,6919
-unigram,ago,6887
-unigram,break,6864
-unigram,advice,6819
-unigram,needs,6816
-unigram,isn,6728
-unigram,extra,6713
-unigram,family,6699
-unigram,whole,6686
-unigram,quit,6660
-unigram,exactly,6644
-unigram,share,6637
-unigram,tax,6634
-unigram,gets,6630
-unigram,computer,6613
-unigram,nice,6599
-unigram,coffee,6593
-unigram,salary,6581
-unigram,official,6574
-unigram,contract,6569
-unigram,easy,6566
-bigram,read rules,11777
-bigram,submit acknowledgement,11366
-bigram,please take,6295
-bigram,rules please,6240
-bigram,can try,6238
-bigram,post reddit,5928
-bigram,done can,5914
-bigram,read post,5900
-bigram,remotework comments,5881
-bigram,you're done,5810
-bigram,post sub,5776
-bigram,comment post,5726
-bigram,take moment,5719
-bigram,thank understanding,5708
-bigram,post remotework,5692
-bigram,sub you're,5691
-bigram,community rules,5690
-bigram,rules app,5687
-bigram,message replies,5685
-bigram,app submit,5685
-bigram,case changed,5685
-bigram,subreddit thank,5684
-bigram,main menu,5684
-bigram,guidance check,5684
-bigram,acknowledgement read,5683
-bigram,moment refresh,5683
-bigram,refresh community,5683
-bigram,rules case,5683
-bigram,changed submit,5683
-bigram,acknowledgement clicking,5683
-bigram,clicking read,5683
-bigram,read rules',5683
-bigram,rules' option,5683
-bigram,option main,5683
-bigram,menu subreddit,5683
-bigram,subreddit menu,5683
-bigram,menu comment,5683
-bigram,try submitting,5683
-bigram,submitting post,5683
-bigram,post guidance,5683
-bigram,check tutorial,5683
-bigram,tutorial post,5683
-bigram,reddit readtherulesapp,5683
-bigram,readtherulesapp comments,5683
-bigram,comments fmv,5683
-bigram,fmv tutorial,5683
-bigram,tutorial read,5683
-bigram,post official,5683
-bigram,official readtherulesapp,5683
-bigram,readtherulesapp subreddit,5683
-bigram,understanding sincerely,5683
-bigram,sincerely read-the-rules,5683
-bigram,read-the-rules bot,5683
-bigram,bot message,5683
-bigram,replies monitored,5683
-bigram,remotework read,5681
-bigram,message compose,3253
-bigram,home office,3224
-bigram,please contact,3153
-bigram,action performed,3139
-bigram,bot action,3138
-bigram,performed automatically,3137
-bigram,questions concerns,3102
-bigram,post bot,3091
-bigram,moderators subreddit,3089
-bigram,automatically please,3087
-bigram,contact moderators,3087
-bigram,subreddit message,3087
-bigram,good luck,3080
-bigram,old post,3070
+unigram,can,102475
+unigram,office,78338
+unigram,company,51062
+unigram,post,49477
+unigram,home,47550
+unigram,it's,42374
+unigram,i'm,37511
+unigram,don't,37359
+unigram,don,34925
+unigram,take,33096
+unigram,good,32337
+unigram,hours,30533
+unigram,read,29911
+unigram,something,26306
+unigram,you're,25951
+unigram,new,25674
+unigram,done,24688
+unigram,use,24133
+unigram,looking,23682
+unigram,wfh,23059
+unigram,find,22999
+unigram,rules,22991
+unigram,pay,22774
+unigram,team,22710
+unigram,every,22477
+unigram,never,22276
+unigram,companies,22029
+unigram,everyone,21905
+unigram,someone,21694
+unigram,rto,19573
+unigram,subreddit,19149
+unigram,experience,18768
+unigram,well,18705
+unigram,better,18695
+unigram,try,18148
+unigram,person,18119
+unigram,money,18019
+unigram,please,17677
+unigram,real,17470
+unigram,first,17311
+unigram,sure,17235
+unigram,help,16841
+unigram,always,16679
+unigram,worked,16598
+unigram,start,16562
+unigram,around,16373
+unigram,keep,16089
+unigram,without,16042
+unigram,anyone,16013
+unigram,manager,15776
+unigram,comments,15571
+unigram,remotework,15571
+unigram,long,15515
+unigram,since,15404
+unigram,life,15311
+unigram,anything,15295
+unigram,check,14979
+unigram,that's,14875
+unigram,i've,14862
+unigram,reddit,14586
+unigram,look,14531
+unigram,different,14334
+unigram,employees,14102
+unigram,call,14073
+unigram,bot,14048
+unigram,message,13739
+unigram,another,13684
+unigram,commute,13616
+unigram,meetings,13610
+unigram,desk,13546
+unigram,less,13526
+unigram,thank,13474
+unigram,lol,13463
+unigram,etc,13320
+unigram,maybe,13060
+unigram,care,12965
+unigram,best,12943
+unigram,used,12897
+unigram,trying,12761
+unigram,meeting,12693
+unigram,yes,12689
+unigram,submit,12582
+unigram,hour,12532
+unigram,already,12527
+unigram,role,12509
+unigram,ask,12443
+unigram,away,12421
+unigram,teams,12341
+unigram,least,12230
+unigram,come,12170
+unigram,give,12162
+unigram,part,12140
+unigram,case,12106
+unigram,last,12030
+unigram,else,12008
+unigram,sub,11942
+unigram,menu,11838
+unigram,might,11796
+unigram,acknowledgement,11795
+unigram,business,11783
+unigram,full,11772
+unigram,tutorial,11772
+unigram,let,11762
+unigram,great,11756
+unigram,readtherulesapp,11734
+unigram,remotely,11685
+unigram,lunch,11655
+unigram,boss,11525
+unigram,fully,11471
+unigram,app,11420
+unigram,live,11360
+unigram,enough,11320
+unigram,point,11257
+unigram,probably,11166
+unigram,leave,11090
+unigram,data,11063
+unigram,yeah,11025
+unigram,started,10939
+unigram,love,10935
+unigram,paid,10921
+unigram,everything,10918
+unigram,tell,10848
+unigram,nothing,10836
+unigram,using,10697
+unigram,hard,10666
+unigram,management,10605
+unigram,hybrid,10575
+unigram,makes,10547
+unigram,small,10531
+unigram,though,10524
+unigram,put,10435
+unigram,move,10334
+unigram,old,10298
+unigram,comment,10275
+unigram,may,10250
+unigram,can't,10141
+unigram,workers,10037
+unigram,laptop,9994
+unigram,end,9953
+unigram,sounds,9942
+unigram,set,9904
+unigram,works,9798
+unigram,problem,9770
+unigram,option,9736
+unigram,making,9650
+unigram,bad,9571
+unigram,next,9496
+unigram,doesn't,9467
+unigram,ever,9465
+unigram,phone,9440
+unigram,stuff,9418
+unigram,support,9335
+unigram,big,9315
+unigram,instead,9280
+unigram,talk,9257
+unigram,little,9227
+unigram,free,9224
+unigram,usually,9211
+unigram,email,9203
+unigram,calls,9178
+unigram,minutes,9174
+unigram,online,9079
+unigram,employee,9038
+unigram,reason,9028
+unigram,either,9021
+unigram,roles,9008
+unigram,personal,8988
+unigram,space,8975
+unigram,changed,8974
+unigram,times,8971
+unigram,doesn,8924
+unigram,sometimes,8871
+unigram,state,8870
+unigram,account,8855
+unigram,place,8855
+unigram,mean,8787
+unigram,open,8758
+unigram,main,8498
+unigram,change,8496
+unigram,per,8356
+unigram,house,8324
+unigram,went,8249
+unigram,position,8229
+unigram,community,8165
+unigram,kind,8156
+unigram,questions,8105
+unigram,stay,8080
+unigram,employer,8071
+unigram,especially,7964
+unigram,hiring,7943
+unigram,understand,7906
+unigram,didn't,7894
+unigram,didn,7892
+unigram,i'd,7880
+unigram,moment,7879
+unigram,worth,7784
+unigram,honestly,7783
+unigram,offer,7732
+unigram,room,7729
+unigram,based,7711
+unigram,thanks,7667
+unigram,outside,7616
+unigram,scam,7586
+unigram,skills,7576
+unigram,others,7539
+unigram,productivity,7502
+unigram,issue,7495
+unigram,told,7486
+unigram,social,7464
+unigram,automatically,7407
+unigram,kids,7399
+unigram,definitely,7388
+unigram,literally,7371
+unigram,needed,7346
+unigram,bit,7324
+unigram,isn't,7320
+unigram,understanding,7313
+unigram,saying,7259
+unigram,tasks,7190
+unigram,project,7163
+unigram,side,7074
+unigram,taking,7065
+unigram,country,7043
+unigram,shit,7025
+unigram,they're,6990
+unigram,covid,6988
+unigram,found,6979
+unigram,often,6969
+unigram,unless,6946
+unigram,walk,6931
+unigram,ago,6912
+unigram,break,6879
+unigram,advice,6862
+unigram,needs,6837
+unigram,isn,6765
+unigram,official,6761
+unigram,guidance,6752
+unigram,replies,6747
+unigram,extra,6727
+unigram,whole,6720
+unigram,family,6713
+unigram,quit,6713
+unigram,exactly,6677
+unigram,share,6666
+unigram,gets,6662
+unigram,tax,6644
+unigram,computer,6628
+unigram,salary,6628
+unigram,nice,6615
+unigram,coffee,6610
+bigram,read rules,12147
+bigram,submit acknowledgement,11734
+bigram,please take,6481
+bigram,can try,6426
+bigram,rules please,6424
+bigram,post reddit,6113
+bigram,done can,6098
+bigram,read post,6085
+bigram,remotework comments,6065
+bigram,you're done,5994
+bigram,post sub,5960
+bigram,comment post,5910
+bigram,take moment,5903
+bigram,thank understanding,5892
+bigram,post remotework,5876
+bigram,sub you're,5875
+bigram,community rules,5874
+bigram,rules app,5871
+bigram,message replies,5869
+bigram,app submit,5869
+bigram,case changed,5869
+bigram,subreddit thank,5868
+bigram,main menu,5868
+bigram,guidance check,5868
+bigram,acknowledgement read,5867
+bigram,moment refresh,5867
+bigram,refresh community,5867
+bigram,rules case,5867
+bigram,changed submit,5867
+bigram,acknowledgement clicking,5867
+bigram,clicking read,5867
+bigram,read rules',5867
+bigram,rules' option,5867
+bigram,option main,5867
+bigram,menu subreddit,5867
+bigram,subreddit menu,5867
+bigram,menu comment,5867
+bigram,try submitting,5867
+bigram,submitting post,5867
+bigram,post guidance,5867
+bigram,check tutorial,5867
+bigram,tutorial post,5867
+bigram,reddit readtherulesapp,5867
+bigram,readtherulesapp comments,5867
+bigram,comments fmv,5867
+bigram,fmv tutorial,5867
+bigram,tutorial read,5867
+bigram,post official,5867
+bigram,official readtherulesapp,5867
+bigram,readtherulesapp subreddit,5867
+bigram,understanding sincerely,5867
+bigram,sincerely read-the-rules,5867
+bigram,read-the-rules bot,5867
+bigram,bot message,5867
+bigram,replies monitored,5867
+bigram,remotework read,5865
+bigram,message compose,3337
+bigram,please contact,3237
+bigram,home office,3227
+bigram,action performed,3223
+bigram,bot action,3222
+bigram,performed automatically,3221
+bigram,questions concerns,3186
+bigram,post bot,3175
+bigram,moderators subreddit,3173
+bigram,automatically please,3171
+bigram,contact moderators,3171
+bigram,subreddit message,3171
+bigram,old post,3154
+bigram,account new,3141
+bigram,least old,3136
+bigram,good luck,3121
+bigram,accounts least,3121
+bigram,post automatically,3115
+bigram,automatically account,3115
+bigram,new participate,3115
+bigram,participate subreddit,3115
+bigram,subreddit accounts,3115
+bigram,compose remotework,3115
+bigram,remotework questions,3115
 bigram,real estate,3060
-bigram,account new,3057
-bigram,least old,3052
-bigram,accounts least,3037
-bigram,post automatically,3031
-bigram,automatically account,3031
-bigram,new participate,3031
-bigram,participate subreddit,3031
-bigram,subreddit accounts,3031
-bigram,compose remotework,3031
-bigram,remotework questions,3031
-bigram,don't care,2999
-bigram,data entry,2523
-bigram,customer service,2368
-bigram,anyone else,2228
-bigram,social media,2125
-bigram,can help,2103
-bigram,everyone else,2092
-bigram,makes sense,2011
-bigram,i'm sure,1856
-bigram,someone else,1836
-bigram,can find,1830
-bigram,office space,1783
-bigram,mental health,1756
+bigram,don't care,3004
+bigram,data entry,2527
+bigram,customer service,2376
+bigram,anyone else,2235
+bigram,social media,2130
+bigram,can help,2113
+bigram,everyone else,2096
+bigram,makes sense,2014
+bigram,someone else,1871
+bigram,i'm sure,1867
+bigram,can find,1838
+bigram,office space,1785
+bigram,mental health,1761
 bigram,return office,1749
-bigram,can done,1587
-bigram,entry level,1559
-bigram,can use,1507
-bigram,come office,1496
-bigram,can take,1488
-bigram,every single,1473
-bigram,lunch break,1473
-bigram,utm source,1412
-bigram,don care,1409
-bigram,can tell,1372
+bigram,can done,1590
+bigram,entry level,1565
+bigram,can use,1513
+bigram,come office,1501
+bigram,can take,1495
+bigram,every single,1475
+bigram,lunch break,1474
+bigram,utm source,1417
+bigram,don care,1416
+bigram,can tell,1381
 bigram,call center,1338
 bigram,standing desk,1326
-bigram,long term,1314
-bigram,something else,1263
-bigram,customer support,1257
-bigram,start looking,1218
-bigram,i'm looking,1217
-bigram,pay cut,1200
-bigram,office can,1151
-bigram,find something,1139
-bigram,utm medium,1112
-bigram,hey everyone,1089
-bigram,i've seen,1058
-bigram,stay home,1058
-bigram,virtual assistant,1039
-bigram,take care,1038
-bigram,coffee shop,1026
-bigram,utm campaign,1025
+bigram,long term,1318
+bigram,something else,1278
+bigram,customer support,1263
+bigram,start looking,1244
+bigram,i'm looking,1220
+bigram,pay cut,1201
+bigram,find something,1155
+bigram,office can,1153
+bigram,utm medium,1117
+bigram,hey everyone,1090
+bigram,i've seen,1062
+bigram,stay home,1060
+bigram,virtual assistant,1046
+bigram,take care,1041
+bigram,utm campaign,1030
+bigram,coffee shop,1027
 bigram,worked home,1022
 bigram,remove post,1007
 bigram,rules sub,1003
-bigram,please remove,1001
-bigram,red flag,971
-bigram,office home,954
-bigram,side hustle,938
-bigram,find new,918
-bigram,home can,914
-bigram,find another,910
-bigram,looking new,906
-bigram,life balance,897
+bigram,please remove,1002
+bigram,red flag,973
+bigram,office home,958
+bigram,find new,941
+bigram,side hustle,939
+bigram,looking new,930
+bigram,find another,919
+bigram,home can,915
+bigram,life balance,898
 bigram,source referral,895
-bigram,good morning,894
-bigram,i've worked,886
+bigram,good morning,895
+bigram,i've worked,892
 bigram,commercial real,886
-bigram,i've never,874
+bigram,i've never,877
 bigram,worked office,868
 bigram,care don't,865
 bigram,share utm,861
-bigram,offer letter,854
-bigram,small talk,849
-bigram,big deal,838
-bigram,can home,830
+bigram,offer letter,855
+bigram,small talk,850
+bigram,big deal,840
+bigram,can home,831
 bigram,sub already,824
 bigram,cost living,814
+bigram,something similar,812
 bigram,mercor list,811
+bigram,can afford,809
+bigram,anything else,807
 bigram,already talk,807
+bigram,doesn't mean,805
+bigram,doesn mean,805
 bigram,care excuses,805
-bigram,can afford,804
-bigram,something similar,803
 bigram,can easily,803
-bigram,anything else,802
-bigram,doesn't mean,801
-bigram,don't understand,799
-bigram,referral utm,795
-bigram,love hear,791
-bigram,doesn mean,791
+bigram,don't understand,801
+bigram,love hear,796
+bigram,referral utm,796
+bigram,something can,789
 bigram,walking pad,788
-bigram,something can,786
-bigram,living room,782
-bigram,don understand,779
-bigram,i'm trying,777
-bigram,team members,767
-bigram,company can,767
-bigram,per hour,760
-bigram,trying find,758
-bigram,hours per,758
-bigram,mouse jiggler,750
+bigram,living room,783
+bigram,don understand,781
+bigram,i'm trying,778
+bigram,company can,773
+bigram,team members,772
+bigram,per hour,764
+bigram,trying find,761
+bigram,hours per,759
+bigram,mouse jiggler,751
+bigram,can start,744
 bigram,flexible hours,741
-bigram,can start,739
-bigram,leave house,736
+bigram,leave house,737
 bigram,campaign referral,733
-bigram,done home,717
+bigram,done home,718
+bigram,save money,709
 bigram,productive home,709
-bigram,save money,708
-bigram,it's hard,707
+bigram,it's hard,709
 bigram,medium share,705
-bigram,miles away,690
+bigram,miles away,691
+bigram,little bit,690
+bigram,worked remotely,689
 bigram,gets done,688
-bigram,worked remotely,685
 bigram,video calls,683
-bigram,little bit,681
 bigram,tips tricks,681
-bigram,everything else,668
-bigram,since covid,666
-bigram,doesn't matter,660
-bigram,walk around,653
-bigram,another country,651
+bigram,everything else,671
+bigram,since covid,667
+bigram,doesn't matter,666
+bigram,another country,659
+bigram,walk around,654
 bigram,office hours,645
+bigram,health insurance,642
 bigram,post welcome,642
-bigram,health insurance,639
+bigram,i'm sorry,638
 bigram,find don't,634
 bigram,find board,633
-bigram,i'm sorry,632
 bigram,phone calls,632
-bigram,face face,627
-bigram,done remotely,626
-bigram,can give,625
-bigram,never heard,622
+bigram,can give,630
+bigram,face face,629
+bigram,done remotely,627
+bigram,never heard,624
 bigram,hour commute,622
 bigram,rto mandate,621
 bigram,helping find,617
+bigram,upper management,616
 bigram,voted rules,613
-bigram,currently looking,609
+bigram,currently looking,610
 bigram,thanks advance,608
-bigram,upper management,608
+bigram,office chair,607
 bigram,board rules,607
-bigram,office chair,606
 bigram,violating sub,604
 bigram,can change,601
 bigram,sub clearly,599
@@ -471,31 +471,31 @@ bigram,board giving,595
 bigram,giving tips,595
 bigram,excuses worse,595
 bigram,worse excuse,595
+bigram,keyboard mouse,594
 bigram,excuse please,594
-bigram,keyboard mouse,593
-bigram,high school,584
+bigram,high school,585
 bigram,everyone office,583
-bigram,can keep,581
-bigram,first place,581
-bigram,never worked,576
+bigram,can keep,582
+bigram,first place,582
+bigram,never worked,577
 bigram,open office,576
-bigram,can handle,572
-bigram,you're looking,570
-bigram,project management,569
-bigram,doesn matter,568
-bigram,software engineer,567
-bigram,money online,566
+bigram,can handle,575
+bigram,doesn matter,572
+bigram,you're looking,571
+bigram,project management,570
+bigram,money online,569
+bigram,software engineer,569
 bigram,rto mandates,562
-bigram,good idea,557
+bigram,good idea,560
+bigram,somewhere else,560
+bigram,making money,557
 bigram,welcome join,557
-bigram,making money,554
+bigram,trying figure,554
+bigram,social life,554
 bigram,spend money,554
 bigram,take review,554
-bigram,social life,553
 bigram,role future,553
-bigram,trying figure,551
-bigram,somewhere else,550
-bigram,can imagine,549
-bigram,can ask,549
+bigram,can imagine,551
+bigram,can ask,551
+bigram,every morning,549
 bigram,join talk,549
-bigram,team building,548
